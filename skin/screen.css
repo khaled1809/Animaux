@@ -1,0 +1,132 @@
+html {
+  overflow-y: scroll;
+}
+
+body {
+  max-width: 60em;
+  margin: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(120deg, #f0f8ff, #e0f7fa);
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Figures (images avec légende) */
+figure {
+  float: right;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  padding: .8em;
+  border-radius: 10px;
+  background: #fff;
+  max-width: 300px;
+  margin: 1em;
+}
+
+figure .sample {
+  height: 300px;
+  margin: .5em auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+figure .sample:hover {
+  transform: scale(1.05);
+}
+
+/* Menu principal */
+.menu ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: space-around;
+  background: #006064;
+  border-radius: 8px;
+  margin: 1em 0;
+}
+
+.menu ul li a {
+  display: block;
+  padding: .8em 1.2em;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.menu ul li a:hover {
+  background: #004d40;
+  transform: translateY(-2px);
+  border-radius: 6px;
+}
+
+/* Galerie */
+.gallery {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-flow: row wrap;
+  gap: .8em;
+  justify-content: center;
+}
+
+.gallery a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 18em;
+  border: none;
+  border-radius: 10px;
+  text-decoration: none;
+  color: inherit;
+  padding: 1em;
+  margin: .3em;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery a:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.gallery h3 {
+  margin: .6em 0 0 0;
+  font-size: 1.1em;
+  color: #00796b;
+}
+
+.gallery .sample {
+  height: 4em;
+  width: 6em;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: .5em;
+}
+
+/* Formulaires */
+input::invalid {
+  border: 2px solid crimson;
+  outline: none;
+}
+
+label .error {
+  color: crimson;
+  font-weight: bold;
+  font-size: .9em;
+  margin-left: .5em;
+}
+
+/* Messages de feedback */
+.feedback {
+  text-align: center;
+  font-weight: bold;
+  color: white;
+  background: crimson;
+  border-radius: 1em;
+  margin: 1em auto;
+  max-width: 90%;
+  padding: .7em 1em;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
